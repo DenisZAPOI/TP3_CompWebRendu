@@ -3,6 +3,7 @@ import viteLogo from '/vite.svg'
 import './App.css'
 import './Counter.tsx'
 import Counter from "./Counter.tsx";
+import TodoList from "./TodoList.tsx";
 
 function App() {
 
@@ -22,9 +23,9 @@ function App() {
         </div>
         <div>
             <h1>Exercice 2</h1>
+            <TodoList></TodoList>
+        </div>
 
-
-</div>
 
 
     </>
