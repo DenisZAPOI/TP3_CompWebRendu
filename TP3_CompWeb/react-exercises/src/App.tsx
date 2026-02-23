@@ -4,6 +4,7 @@ import './App.css'
 import './Counter.tsx'
 import Counter from "./Counter.tsx";
 import TodoList from "./TodoList.tsx";
+import ContactForm from "./ContactForm.tsx";
 
 function App() {
 
@@ -24,6 +25,10 @@ function App() {
         <div>
             <h1>Exercice 2</h1>
             <TodoList></TodoList>
+        </div>
+        <div>
+            <h1>Exercice 3</h1>
+            <ContactForm></ContactForm>
         </div>
 
 
